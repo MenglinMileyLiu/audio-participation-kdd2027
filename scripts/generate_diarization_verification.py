@@ -244,7 +244,7 @@ def create_guide():
     return """# RA Diarization Verification Guide
 **Project:** Measuring Citizen Participation in Local Government
 **Task:** Speaker Diarization Accuracy Verification
-**PI:** Prof. Menglin (Miley) Liu
+**PI:** Prof. Menglin Liu
 
 ---
 

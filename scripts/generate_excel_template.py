@@ -62,7 +62,7 @@ def create_instructions_sheet(ws):
         ("INSTRUCTIONS: Video-Based Speaker Annotation", TITLE_FONT),
         ("", None),
         ("Project: Measuring Citizen Participation in Local Government", SUBTITLE_FONT),
-        ("PI: Prof. Menglin (Miley) Liu", SUBTITLE_FONT),
+        ("PI: Prof. Menglin Liu", SUBTITLE_FONT),
         ("", None),
         ("=" * 80, None),
         ("OVERVIEW", SUBTITLE_FONT),

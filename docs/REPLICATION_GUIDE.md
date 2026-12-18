@@ -43,7 +43,7 @@ All Python dependencies are listed in `requirements.txt`:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/MenglinMileyLiu/audio-participation.git
+git clone https://github.com/ANONYMIZED/audio-participation.git
 cd audio-participation
 ```
 

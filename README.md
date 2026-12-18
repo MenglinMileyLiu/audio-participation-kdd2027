@@ -2,7 +2,7 @@
 
 Code and released data for the KDD 2027 (AI for Sciences Track) paper:
 
-> Menglin (Miley) Liu, J. Sophia Wang, and Ge Shi. 2027. *Measuring Public
+> Menglin Liu, J. Sophia Wang, and Ge Shi. 2027. *Measuring Public
 > Participation in Local Government with Audio-Based Speaker Classification.* In
 > Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data
 > Mining V.1 (KDD 2027). ACM. DOI: TBD.
