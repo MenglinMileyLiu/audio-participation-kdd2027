@@ -1,0 +1,4 @@
+variant,n_segments,accuracy,kappa,citizen_precision,citizen_recall,citizen_f1,official_precision,official_recall,model,wall_time_min,sec_per_segment,total_input_tokens,total_output_tokens,cost_usd
+5-shot baseline,385,0.8987,0.6831,0.6628,0.8507,0.7451,,,,,,,,
+Pass 3 bootstrap,352,0.9091,0.6786,0.7213,0.7458,0.7333,,,,,,,,
+2b_window3_labels,245,0.9102,0.715,0.7708,0.7708,0.7708,0.9442,0.9442,gemini-2.5-flash,107.13,26.24,317074.0,245.0,0.3177

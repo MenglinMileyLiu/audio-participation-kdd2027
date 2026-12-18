@@ -1,0 +1,23 @@
+city,mtype,n_meetings,floor_pooled,floor_median
+Asbury_Park,board/commission,207,12.2,6.1
+Asbury_Park,city council (regular),156,33.6,28.7
+Asbury_Park,committee,1,0.0,0.0
+Brockton,board/commission,82,13.4,9.7
+Brockton,ceremonial/special,1,53.5,53.5
+Brockton,city council (regular),84,5.0,0.1
+Brockton,committee,112,3.5,0.0
+Brockton,other/uncategorized,8,9.3,3.5
+Brockton,school committee/education,141,4.6,0.2
+Brockton,subcommittee,71,2.6,0.0
+Inglewood,ceremonial/special,5,5.9,5.3
+Inglewood,city council (regular),135,22.3,18.4
+Inglewood,other/uncategorized,1,5.6,5.6
+Jersey_City,board/commission,127,14.9,14.2
+Jersey_City,city council (regular),149,39.7,19.5
+Jersey_City,committee,1,7.5,7.5
+Jersey_City,other/uncategorized,22,35.0,32.6
+New_Brunswick,board/commission,148,22.4,12.3
+New_Brunswick,city council (regular),85,38.1,36.3
+New_Brunswick,committee,3,27.7,10.0
+New_Brunswick,other/uncategorized,23,24.7,13.4
+New_Brunswick,school committee/education,3,30.3,20.1

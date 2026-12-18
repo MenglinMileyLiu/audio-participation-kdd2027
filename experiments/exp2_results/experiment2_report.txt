@@ -1,0 +1,36 @@
+======================================================================
+EXPERIMENT 2: MULTI-AGENT DELIBERATION (LAYER 1)
+======================================================================
+
+Date: 2026-03-18 07:30
+Model: gemini-2.5-flash
+Temperature: 0.0
+Window size: 3
+Total segments: 246
+Pricing: $1.0/M audio input, $2.5/M output tokens
+
+Segments per meeting:
+  Albany City Council - Feb. 3, 2020: 46 segments (46 with temporal data)
+  City of Chino - Oct 20, 2020: 150 segments (150 with temporal data)
+  City of Chino - Sept 15, 2020: 50 segments (50 with temporal data)
+
+Label distribution:
+  official: 198 (80.5%)
+  citizen: 48 (19.5%)
+
+Design:
+  2a: Send window audio only (no neighbor labels)
+  2b: Send window audio + Pass 3 bootstrap labels for neighbors
+
+Classification metrics:
+          variant  n_segments  accuracy  kappa  citizen_precision  citizen_recall  citizen_f1
+2b_window3_labels         245    0.9102  0.715             0.7708          0.7708      0.7708
+
+Cost & computation:
+          variant            model  wall_time_min  sec_per_segment  total_input_tokens  total_output_tokens  cost_usd
+2b_window3_labels gemini-2.5-flash         107.13            26.24              317074                  245    0.3177
+
+Total cost (all variants): $0.3177
+Total wall time (all variants): 107.1 min
+
+======================================================================

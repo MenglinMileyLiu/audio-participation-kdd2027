@@ -1,0 +1,28 @@
+Data license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The datasets in this repository — specifically the de-identified human
+annotations (data/ground_truth/), the data-partition definitions, and the
+derived aggregate participation measures (results/) — are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit (cite the paper below),
+provide a link to the license, and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:          https://creativecommons.org/licenses/by/4.0/
+
+Attribution:
+  Menglin (Miley) Liu, J. Sophia Wang, and Ge Shi. 2027. Measuring Public
+  Participation in Local Government with Audio-Based Speaker Classification.
+  In Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and
+  Data Mining V.1 (KDD 2027). ACM.
+
+Scope and limits:
+  - This license does NOT cover the raw meeting audio, which is not
+    redistributed here and remains available from the cities' official public
+    channels under those platforms' terms.
+  - The annotations label institutional role (official vs. member of the
+    public) only. They contain no speaker identities or demographic attributes.
+    See RESPONSIBLE_USE.md for prohibited uses.
+  - Software (code) is licensed separately under the MIT License — see LICENSE.

@@ -1,0 +1,7 @@
+Place_Name,Name of census place in which the reform took place
+cbsaname10,Name of the core-based statistical area (CBSA) in which the place is located
+geoid,Census geographic identifier for the place in which the reform took place
+ReformYear,Year of the rent control reform
+Total_RC,Total number of rent control reforms in that place in that year
+MoreRestrictive_RC,"Number of reforms that made the law more restrictive, meaning they increased ownership costs for landlords or created more favorable conditions for tenants"
+LessRestrictive_RC,"Number of reforms that made the law less restrictive, meaning they reduced ownership costs for landlords or created less favorable conditions for tenants"

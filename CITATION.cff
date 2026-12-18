@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "Measuring Public Participation in Local Government with Audio-Based Speaker Classification"
+authors:
+  - family-names: "Liu"
+    given-names: "Menglin"
+    orcid: "https://orcid.org/0000-0002-0868-2515"
+  - family-names: "Wang"
+    given-names: "J. Sophia"
+    orcid: "https://orcid.org/0000-0002-8474-4001"
+  - family-names: "Shi"
+    given-names: "Ge"
+    orcid: "https://orcid.org/0000-0002-6944-6874"
+license: MIT
+repository-code: "https://github.com/ANONYMIZED"   # TODO: set to the public repo URL
+preferred-citation:
+  type: conference-paper
+  title: "Measuring Public Participation in Local Government with Audio-Based Speaker Classification"
+  authors:
+    - family-names: "Liu"
+      given-names: "Menglin"
+    - family-names: "Wang"
+      given-names: "J. Sophia"
+    - family-names: "Shi"
+      given-names: "Ge"
+  collection-title: "Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 (KDD 2027)"
+  publisher:
+    name: "ACM"
+  year: 2027
+  doi: "TODO"   # TODO: paste the ACM-assigned DOI

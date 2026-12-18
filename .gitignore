@@ -1,0 +1,40 @@
+# Secrets
+.env
+*.key
+*.pem
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+build/
+dist/
+
+# Raw audio / video — NOT redistributed (public on cities' channels)
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.mp4
+*.mkv
+
+# Large binaries / models / caches
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.h5
+
+# Scratch / logs / OS
+*.log
+*.tmp
+.DS_Store
+.ipynb_checkpoints
