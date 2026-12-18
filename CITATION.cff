@@ -12,7 +12,7 @@ authors:
     given-names: "Ge"
     orcid: "https://orcid.org/0000-0002-6944-6874"
 license: MIT
-repository-code: "https://github.com/ANONYMIZED"   # TODO: set to the public repo URL
+repository-code: "https://github.com/MenglinMileyLiu/audio-participation-kdd2027"
 preferred-citation:
   type: conference-paper
   title: "Measuring Public Participation in Local Government with Audio-Based Speaker Classification"
