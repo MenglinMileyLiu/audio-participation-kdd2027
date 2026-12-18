@@ -43,6 +43,7 @@ before using this code or data.
 │   └── ground_truth/ground_truth_consolidated.csv
 ├── results/                derived aggregate participation measures (paper tables)
 ├── docs/                   replication guide + classification notes
+├── SUPPLEMENT.pdf          online supplement: appendices A–J (algorithms, prompts, proofs, extended tables)
 ├── requirements.txt
 ├── .env.example            copy to .env and set GOOGLE_API_KEY
 ├── LICENSE                 MIT (code)
